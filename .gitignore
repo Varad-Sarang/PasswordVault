@@ -1,0 +1,8 @@
+.metadata/
+Servers/
+build/
+target/
+.settings/
+.classpath
+.project
+WEB-INF/lib/*.jar
