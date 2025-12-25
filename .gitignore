@@ -1,8 +1,26 @@
+# Java
+*.class
+*.log
+
+# Eclipse / IntelliJ / VSCode
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Build
+target/
+build/
+
+# Tomcat
 .metadata/
 Servers/
-build/
-target/
-.settings/
-.classpath
-.project
-WEB-INF/lib/*.jar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# DB config (if any secrets)
+db.properties
